@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/nginx-120@sha256:f83d9c62c22e0d6f241fb38d42c460eb58611c2b812f06abaa5093c8e1aef6a2
+FROM registry.access.redhat.com/ubi9/nginx-120@sha256:50e27e20d39a8d8349066d56650b3affc69bd68cfa3725aa4d36d2db254a06c6
 
 USER root
 
